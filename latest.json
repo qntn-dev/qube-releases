@@ -10,16 +10,16 @@
   "notes": "0.7.2\nFixed:\n* Qube no longer quits when Essentials move aside\n* Sites such as bol.com no longer block Qube as a bot\n\n0.7.1\nImproved:\n* The latest security updates for websites\n* Steadier Netflix playback with Ambient Glow on\n\n0.7.0\nNew:\n* A Picture in Picture button on videos\n\nImproved:\n* Sites without an icon get a letter icon in their own colour\n\n0.6.1\nImproved:\n* New look for the command bar, and it completes more of your sites\n\nFixed:\n* The letter y can be typed in websites again\n\n0.6.0\nNew:\n* A version for Windows on Arm PCs\n* Capture and Capture Full Page\n* Developer Mode per site, with its own toolbar\n* Site notifications on Essentials and tabs in the sidebar\n* Never Unload for pinned tabs and Essentials\n* Qube asks before the last window closes\n\nImproved:\n* Peek opens and closes more smoothly\n* Links that Essentials and pinned tabs open in a new tab show as a Peek\n* New look for the command bar and the page menu\n* Folders and pinned tabs in any order, and folders can be dragged\n* Find on Page: Return asks Qube Spark about the page\n* Colours follow the Space throughout the sidebar\n* A site's question stays until you answer it\n\nFixed:\n* PDFs scroll smoothly\n* Uploading files works again\n* Sidebar icons stay sharp when the display scale changes",
   "summary": "Qube no longer quits when Essentials move aside, and bol.com works again.",
   "mac": {
-    "version": "0.10.30",
-    "name": "Qube for Mac 0.10.30",
-    "published": "2026-11-25",
+    "version": "0.10.31",
+    "name": "Qube for Mac 0.10.31",
+    "published": "2026-12-01",
     "setup": {
-      "url": "https://github.com/qntn-dev/qube-releases/releases/download/mac-v0.10.30/Qube-0.10.30-mac.zip",
-      "size": 181508619,
-      "sha256": "c5b958a7b4ed553d0ec76a25db168529155385af91202bdecd0d45555aac70d9"
+      "url": "https://github.com/qntn-dev/qube-releases/releases/download/mac-v0.10.31/Qube-0.10.31-mac.zip",
+      "size": 181694088,
+      "sha256": "1e326ed5840e00374edce4e6b3619ca22f93106d815a73f127407be896e3695b"
     },
-    "notes": "New:\n\n* Manage Extension when you right-click an extension\n\nFixed:\n\n* Messages stood in the middle of the page and stayed too long",
-    "summary": "Messages like Copied Current URL now show in the top right corner and go sooner."
+    "notes": "New:\n\n* Import Spaces from Chrome, Dia and Edge\n* A progress bar on the media card\n* Unload Space, and Open Site Links Here on a tab's menu\n* Paste and Go, also with ⌘ held over New Tab\n\nFixed:\n\n* Qube crashed when a site asked for your camera and microphone\n* A split pane could stay white\n* The page menu's rows overlapped",
+    "summary": "Import from Chrome, Dia and Edge, a progress bar for media, and many fixes."
   },
   "setupArm64": {
     "url": "https://github.com/qntn-dev/qube-releases/releases/download/v0.7.2/Qube-0.7.2-arm64-setup.exe",
